@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6195.44",
+    "ma10": "5876.843",
+    "previous_ma10": "5866.538",
+    "deviation_pct": "5.421227009127179337613749400"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "000525",
+      "name": "红太阳",
+      "market": "sz",
+      "close": "4.71",
+      "turnover_pct": "10.79",
+      "amount_yuan": "534146100.00"
+    }
+  ]
+}
