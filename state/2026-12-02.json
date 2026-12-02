@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6281.69",
+    "ma10": "5899.73",
+    "previous_ma10": "5876.843",
+    "deviation_pct": "6.474194581785946136518111800"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "600611",
+      "name": "大众交通",
+      "market": "sh",
+      "close": "4.21",
+      "turnover_pct": "8.59",
+      "amount_yuan": "548064200.00"
+    }
+  ]
+}
