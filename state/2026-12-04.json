@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6070.00",
+    "ma10": "5979.556",
+    "previous_ma10": "5937.419",
+    "deviation_pct": "1.512553774895661149423134400"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "002042",
+      "name": "华孚时尚",
+      "market": "sz",
+      "close": "4.30",
+      "turnover_pct": "7.40",
+      "amount_yuan": "514768800.00"
+    }
+  ]
+}
