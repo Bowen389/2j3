@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "status": "scanned",
+  "route": "ma10_up_index_below",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5980.25",
+    "ma10": "5996.349",
+    "previous_ma10": "5979.556",
+    "deviation_pct": "-0.2684800367690406278887369600"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "000711",
+      "name": "京蓝科技",
+      "market": "sz",
+      "close": "4.48"
+    },
+    {
+      "code": "002172",
+      "name": "澳洋健康",
+      "market": "sz",
+      "close": "4.81"
+    },
+    {
+      "code": "002578",
+      "name": "闽发铝业",
+      "market": "sz",
+      "close": "4.54"
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
+      "market": "sh",
+      "close": "3.18"
+    }
+  ]
+}
