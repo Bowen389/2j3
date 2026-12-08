@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6175.06",
+    "ma10": "6033.954",
+    "previous_ma10": "5996.349",
+    "deviation_pct": "2.338532908935003481962242300"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "000889",
+      "name": "中嘉博创",
+      "market": "sz",
+      "close": "4.09",
+      "turnover_pct": "14.65",
+      "amount_yuan": "503913000.00"
+    },
+    {
+      "code": "002069",
+      "name": "獐子岛",
+      "market": "sz",
+      "close": "4.26",
+      "turnover_pct": "11.00",
+      "amount_yuan": "313658900.00"
+    }
+  ]
+}
