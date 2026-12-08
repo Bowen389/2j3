@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08",
+  "signal_date": "2026-12-07",
+  "route": "ma10_up_index_below",
+  "status": "complete",
+  "candidates": [
+    {
+      "code": "000711",
+      "name": "京蓝科技",
+      "market": "sz",
+      "close": "4.48",
+      "open": "4.70",
+      "previous_close": "4.48",
+      "gap_pct": "4.9107"
+    }
+  ],
+  "unavailable_codes": []
+}
