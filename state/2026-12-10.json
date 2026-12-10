@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6188.10",
+    "ma10": "6157.017",
+    "previous_ma10": "6091.391",
+    "deviation_pct": "0.504838625587683126423071400"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "002059",
+      "name": "云南旅游",
+      "market": "sz",
+      "close": "4.09",
+      "turnover_pct": "8.78",
+      "amount_yuan": "346203700.00"
+    },
+    {
+      "code": "002570",
+      "name": "贝因美",
+      "market": "sz",
+      "close": "4.83",
+      "turnover_pct": "8.76",
+      "amount_yuan": "444156400.00"
+    }
+  ]
+}
