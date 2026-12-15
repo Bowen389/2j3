@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6195.61",
+    "ma10": "6163.207",
+    "previous_ma10": "6163.19",
+    "deviation_pct": "0.525749013460037931550895500"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "600658",
+      "name": "电子城",
+      "market": "sh",
+      "close": "4.17",
+      "turnover_pct": "10.26",
+      "amount_yuan": "462219400.00"
+    }
+  ]
+}
