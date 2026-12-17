@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "status": "scanned",
+  "route": null,
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6203.24",
+    "ma10": "6143.037",
+    "previous_ma10": "6154.292",
+    "deviation_pct": "0.980020143131158090045689100"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": []
+}
