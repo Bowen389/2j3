@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "status": "scanned",
+  "route": "ma10_up_index_below",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6130.16",
+    "ma10": "6149.053",
+    "previous_ma10": "6143.037",
+    "deviation_pct": "-0.3072505636233742008728823800"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "000566",
+      "name": "海南海药",
+      "market": "sz",
+      "close": "3.78"
+    },
+    {
+      "code": "000572",
+      "name": "海马汽车",
+      "market": "sz",
+      "close": "3.50"
+    },
+    {
+      "code": "000796",
+      "name": "凯撒旅业",
+      "market": "sz",
+      "close": "3.38"
+    },
+    {
+      "code": "000955",
+      "name": "欣龙控股",
+      "market": "sz",
+      "close": "3.40"
+    },
+    {
+      "code": "002682",
+      "name": "龙洲股份",
+      "market": "sz",
+      "close": "4.15"
+    },
+    {
+      "code": "600658",
+      "name": "电子城",
+      "market": "sh",
+      "close": "4.31"
+    }
+  ]
+}
