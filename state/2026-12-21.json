@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "status": "scanned",
+  "route": "ma10_up_index_above_volume_turnover",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "6259.00",
+    "ma10": "6176.928",
+    "previous_ma10": "6149.053",
+    "deviation_pct": "1.328686363188950883027938800"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": []
+}
