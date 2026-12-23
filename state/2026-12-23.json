@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-23",
+  "status": "scanned",
+  "route": "ma10_down_below_2pct",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5994.34",
+    "ma10": "6160.531",
+    "previous_ma10": "6172.689",
+    "deviation_pct": "-2.697673301213807705861718740"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "002191",
+      "name": "劲嘉股份",
+      "market": "sz",
+      "close": "3.61"
+    },
+    {
+      "code": "002519",
+      "name": "银河电子",
+      "market": "sz",
+      "close": "4.91"
+    },
+    {
+      "code": "003012",
+      "name": "东鹏控股",
+      "market": "sz",
+      "close": "4.71"
+    },
+    {
+      "code": "600467",
+      "name": "好当家",
+      "market": "sh",
+      "close": "3.38"
+    }
+  ]
+}
