@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-25",
+  "status": "scanned",
+  "route": "ma10_down_below_2pct",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5930.48",
+    "ma10": "6127.615",
+    "previous_ma10": "6148.158",
+    "deviation_pct": "-3.217157083139198529933750730"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "600120",
+      "name": "浙江东方",
+      "market": "sh",
+      "close": "4.77"
+    }
+  ]
+}
