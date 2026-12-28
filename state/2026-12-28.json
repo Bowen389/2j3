@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "status": "scanned",
+  "route": "ma10_down_below_2pct",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5897.71",
+    "ma10": "6100.012",
+    "previous_ma10": "6127.615",
+    "deviation_pct": "-3.316419705403858221918251960"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "market": "sz",
+      "close": "3.78"
+    },
+    {
+      "code": "002522",
+      "name": "浙江众成",
+      "market": "sz",
+      "close": "4.63"
+    }
+  ]
+}
