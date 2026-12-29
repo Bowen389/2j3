@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "signal_date": "2026-12-28",
+  "route": "ma10_down_below_2pct",
+  "status": "complete",
+  "candidates": [
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "market": "sz",
+      "close": "3.78",
+      "open": "3.88",
+      "previous_close": "3.78",
+      "gap_pct": "2.6455"
+    }
+  ],
+  "unavailable_codes": []
+}
