@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "status": "scanned",
+  "route": "ma10_down_below_2pct",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5933.72",
+    "ma10": "6073.823",
+    "previous_ma10": "6100.012",
+    "deviation_pct": "-2.306669127500093433740166610"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "002593",
+      "name": "日上集团",
+      "market": "sz",
+      "close": "3.91"
+    }
+  ]
+}
