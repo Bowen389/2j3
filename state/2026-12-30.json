@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "status": "scanned",
+  "route": "ma10_down_below_2pct",
+  "strategy_version": 2,
+  "index": {
+    "code": "000852",
+    "close": "5879.39",
+    "ma10": "6042.508",
+    "previous_ma10": "6073.823",
+    "deviation_pct": "-2.699508217448781201448140410"
+  },
+  "open_gap_pct": [
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "code": "600654",
+      "name": "中安科",
+      "market": "sh",
+      "close": "3.23"
+    },
+    {
+      "code": "601068",
+      "name": "中铝国际",
+      "market": "sh",
+      "close": "3.93"
+    }
+  ]
+}
